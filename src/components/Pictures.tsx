@@ -34,7 +34,7 @@ export default function Pictures() {
             <Card3
                 name="Dune: Part Two"
                 description="Paul Atreides kämpft um seine Zukunft auf Arrakis."
-                image="https://th.bing.com/th?id=OIF.LyR%2bdwpCIr%2fevHQj1L0Dew&r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                image="https://tse1.mm.bing.net/th/id/OIP.x7g-qh36kbaWSpTW-GbP1wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
             />
         </div>
     )

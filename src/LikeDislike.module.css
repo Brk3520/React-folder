@@ -1,4 +1,10 @@
 .buttons {
     display: flex;
     gap: 10px;
+    flex-wrap: wrap;
+}
+
+.message {
+    flex-basis: 100%;
+    margin: 0;
 }
